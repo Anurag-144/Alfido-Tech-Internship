@@ -1,0 +1,32 @@
+INSTAGRAM DATA ANALYSIS SUMMARY REPORT
+================================================================================
+
+Analysis Date: 2025-11-16 23:06:21
+
+FILES ANALYZED:
+--------------------------------------------------------------------------------
+comments: 7488 records
+follows: 7623 records
+likes: 8782 records
+photo_tags: 501 records
+photos: 257 records
+tags: 21 records
+users: 100 records
+
+
+KEY METRICS:
+--------------------------------------------------------------------------------
+Total Posts: 257
+Total Likes: 8782
+Average Likes per Post: 34.2
+Total Comments: 7488
+Average Comments per Post: 29.1
+Total Followers/Following: 7623
+Total Tags Used: 21
+
+
+INSIGHTS:
+--------------------------------------------------------------------------------
+✓ Average engagement per post: 63.3 interactions
+✓ Comment-to-like ratio: 85.27%
+✓ Best hour for engagement: 8:00
